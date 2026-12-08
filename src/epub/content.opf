@@ -32,42 +32,42 @@
 		<dc:title id="title">Short Science Fiction</dc:title>
 		<meta property="file-as" refines="#title">Short Science Fiction</meta>
 		<dc:subject id="subject-1">War stories</dc:subject>
-		<dc:subject id="subject-2">Nuclear warfare--Fiction</dc:subject>
-		<dc:subject id="subject-3">Inventions</dc:subject>
-		<dc:subject id="subject-4">Parking garages</dc:subject>
-		<dc:subject id="subject-5">Science fiction</dc:subject>
-		<dc:subject id="subject-6">Short stories</dc:subject>
-		<dc:subject id="subject-7">People with disabilities--Fiction</dc:subject>
-		<dc:subject id="subject-8">Man-woman relationships--Fiction</dc:subject>
-		<dc:subject id="subject-9">Human-alien encounters--Fiction</dc:subject>
-		<dc:subject id="subject-10">Space stations--Fiction</dc:subject>
-		<dc:subject id="subject-11">Private investigators--Fiction</dc:subject>
-		<dc:subject id="subject-12">Time travel--Fiction</dc:subject>
-		<dc:subject id="subject-13">Gods--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85145220</meta>
+		<dc:subject id="subject-2">Nuclear warfare--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008108504</meta>
+		<dc:subject id="subject-3">Inventions</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85067667</meta>
+		<dc:subject id="subject-4">Parking garages</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh85098109</meta>
+		<dc:subject id="subject-5">Science fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh85118629</meta>
+		<dc:subject id="subject-6">Short stories</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh85121813</meta>
+		<dc:subject id="subject-7">People with disabilities--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008109042</meta>
+		<dc:subject id="subject-8">Man-woman relationships--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008107175</meta>
+		<dc:subject id="subject-9">Human-alien encounters--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2008105650</meta>
+		<dc:subject id="subject-10">Space stations--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2010114292</meta>
+		<dc:subject id="subject-11">Private investigators--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-11">LCSH</meta>
 		<meta property="term" refines="#subject-11">sh2008108885</meta>
+		<dc:subject id="subject-12">Time travel--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-12">LCSH</meta>
 		<meta property="term" refines="#subject-12">sh2008112697</meta>
+		<dc:subject id="subject-13">Gods--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-13">LCSH</meta>
 		<meta property="term" refines="#subject-13">sh2009125969</meta>
 		<meta property="schema:genre">Science Fiction</meta>
